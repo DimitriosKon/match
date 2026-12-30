@@ -11,11 +11,14 @@
 
 #include <pulp_cluster/buffers.h>
 
+#ifndef L1_SCRATCHPAD_SIZE
 #ifdef GAP_SDK
 #define L1_SCRATCHPAD_SIZE 101*1024
 #else
 #define L1_SCRATCHPAD_SIZE 38*1024
 #endif
+#endif // L1_SCRATCHPAD_SIZE
+
 // #define CLUSTER_LIB_DEBUG
 #define USE_ODL_KERNEL 1
 #define USE_ODL_KERNEL_PW 1

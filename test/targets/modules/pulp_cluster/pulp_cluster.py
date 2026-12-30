@@ -29,6 +29,7 @@ class PulpCluster(ExecModule):
         )
         self.NUM_CORES = num_cores
         self.L1_SCRATCHPAD_KB_SIZE = l1_kb_size
+        self.module_options["L1_SCRATCHPAD_SIZE"] = f"({l1_kb_size}*1024)"
         self.L2_SHARED_MEM_KB_SIZE = l2_kb_size
         self.L3_FLASH_KB_SIZE = l3_kb_size
         self.ASYNC_DMA = async_dma
