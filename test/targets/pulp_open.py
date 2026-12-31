@@ -10,8 +10,10 @@ from tvm import relay
 
 # pulp config
 PULP_CORES = 8
-L1_SCRATCHPAD_KB_SIZE = 38
-L2_SHARED_MEM_KB_SIZE = 16*1024
+# copy the settings of GAP9
+L1_SCRATCHPAD_KB_SIZE = 101
+MAX_CODE_SIZE_KB = 450 # 350 else 450 for vww_bw free weights
+L2_SHARED_MEM_KB_SIZE = 1536 - MAX_CODE_SIZE_KB
 L3_FLASH_KB_SIZE = 8*1024
 ASYNC_DMA = False
 
